@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Kalender 2027</string>
+    <string name="masjid_name">Masjid Agung Sudirman</string>
+    <string name="masjid_location">Denpasar, Bali</string>
+    <string name="hijri_year_range">1448–1449 Hijriyah</string>
+    <string name="masjid_address">Jl. Slamet Riyadi, Denpasar, Bali</string>
+    <string name="masjid_phone">(0364) 264595</string>
+    <string name="tab_calendar">Kalender</string>
+    <string name="tab_holidays">Hari Besar</string>
+    <string name="tab_info">Masjid</string>
+    <string name="calendar_kicker">KALENDER ISLAMI</string>
+    <string name="calendar_footnote">Tanggal Hijriyah kecil menurut kalender Ummul Qura; hari besar Islam mengikuti SKB 3 Menteri. Penetapan awal Ramadan dan Idul Fitri menunggu sidang isbat (rukyat hilal) sehingga dapat bergeser satu hari.</string>
+    <string name="no_events_month">Tidak ada libur nasional, cuti bersama, atau hari besar Islam pada bulan ini.</string>
+    <string name="empty_notes_message">Belum ada catatan pribadi. Ketuk salah satu tanggal di Kalender untuk menambahkan pengingat atau agenda.</string>
+    <string name="share_button">Bagikan</string>
+    <string name="save_note">Simpan Catatan</string>
+    <string name="delete_note">Hapus</string>
+    <string name="note_saved">Catatan tersimpan</string>
+    <string name="note_deleted">Catatan dihapus</string>
+    <string name="search_holiday_hint">Cari hari besar atau libur…</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_islamic">Hari Besar Islam</string>
+    <string name="filter_ln">Libur Nasional</string>
+    <string name="filter_cb">Cuti Bersama</string>
+</resources>

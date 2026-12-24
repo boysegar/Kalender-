@@ -1,0 +1,6 @@
+{
+  "name": "Kalender 2027",
+  "description": "Kalender Islami 2027 (1448–1449 H) Masjid Agung Sudirman Denpasar, Bali lengkap dengan tanggal Hijriyah Ummul Qura, libur nasional, cuti bersama SKB 3 Menteri, dan catatan pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
